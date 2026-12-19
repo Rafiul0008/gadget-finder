@@ -1,6 +1,6 @@
 {
   "source": "https://gadgets.beebom.com (factual specs/price data)",
-  "generatedAt": "2026-12-18T21:26:41.916Z",
+  "generatedAt": "2026-12-19T03:01:13.405Z",
   "count": 2546,
   "brands": [
     "ASUS",
@@ -5758,15 +5758,15 @@
       "brand": "Ai+",
       "price": {
         "currency": "₹",
-        "amount": 9499,
-        "text": "₹9,499"
+        "amount": 8999,
+        "text": "₹8,999"
       },
       "stores": [
         {
           "store": "Flipkart",
           "key": "flipkart",
-          "price": 9499,
-          "priceText": "₹9,499",
+          "price": 8999,
+          "priceText": "₹8,999",
           "inStock": true,
           "url": "https://www.flipkart.com/ai-pulse-2-blue-64-gb/p/itm9168504534079?pid=MOBHKHPYZFF8KUPC&param=74474&pageUID=1773221013613"
         }
@@ -6314,14 +6314,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-12T12:54:57.851Z",
+      "scrapedAt": "2026-12-19T03:00:36.495Z",
       "image": {
         "file": "assets/phones/ai-plus-pulse-2.png",
         "width": 1000,
         "height": 1000,
         "bytes": 846179,
         "source": "https://cdn.beebom.com/mobile/ai-plus-pulse-2-front-and-back5.png",
-        "fetchedAt": "2026-12-12T12:55:35.731Z"
+        "fetchedAt": "2026-12-19T03:01:14.994Z"
       }
     },
     {
@@ -51330,14 +51330,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:00.711Z",
+      "scrapedAt": "2026-12-19T03:00:34.117Z",
       "image": {
         "file": "assets/phones/boltt-evo.png",
         "width": 1000,
         "height": 1000,
         "bytes": 693903,
         "source": "https://cdn.beebom.com/mobile/boltt-evo-front-back.png",
-        "fetchedAt": "2026-12-18T21:26:43.810Z"
+        "fetchedAt": "2026-12-19T03:01:15.847Z"
       }
     },
     {
@@ -80739,14 +80739,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:47.935Z",
+      "scrapedAt": "2026-12-19T03:00:22.627Z",
       "image": {
         "file": "assets/phones/hmd-pulse-2-pro.png",
         "width": 1000,
         "height": 1000,
         "bytes": 1258554,
         "source": "https://cdn.beebom.com/mobile/hmd-pulse-2-pro-front-back.png",
-        "fetchedAt": "2026-12-18T21:26:45.770Z"
+        "fetchedAt": "2026-12-19T03:01:16.116Z"
       }
     },
     {
@@ -82270,14 +82270,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:32.806Z",
+      "scrapedAt": "2026-12-19T03:00:08.474Z",
       "image": {
         "file": "assets/phones/hmd-rise.png",
         "width": 1000,
         "height": 1000,
         "bytes": 1265327,
         "source": "https://cdn.beebom.com/mobile/hmd-rise-back-front-1.png",
-        "fetchedAt": "2026-12-18T21:26:46.059Z"
+        "fetchedAt": "2026-12-19T03:01:16.385Z"
       }
     },
     {
@@ -105283,14 +105283,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:28.839Z",
+      "scrapedAt": "2026-12-19T03:01:00.908Z",
       "image": {
         "file": "assets/phones/honor-700.png",
         "width": 1000,
         "height": 1000,
         "bytes": 853945,
         "source": "https://cdn.beebom.com/mobile/honor-700-pink-mist-front-and-back.png",
-        "fetchedAt": "2026-12-18T21:26:46.573Z"
+        "fetchedAt": "2026-12-19T03:01:16.655Z"
       }
     },
     {
@@ -105949,14 +105949,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:27.182Z",
+      "scrapedAt": "2026-12-19T03:00:59.199Z",
       "image": {
         "file": "assets/phones/honor-700-pro.png",
         "width": 1000,
         "height": 1000,
         "bytes": 679366,
         "source": "https://cdn.beebom.com/mobile/honor-700-pro-front-and-back3.png",
-        "fetchedAt": "2026-12-18T21:26:47.469Z"
+        "fetchedAt": "2026-12-19T03:01:16.923Z"
       }
     },
     {
@@ -106585,14 +106585,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:28.010Z",
+      "scrapedAt": "2026-12-19T03:01:00.034Z",
       "image": {
         "file": "assets/phones/honor-700s.png",
         "width": 1000,
         "height": 1000,
         "bytes": 618672,
         "source": "https://cdn.beebom.com/mobile/honor-700s-front-and-back1.png",
-        "fetchedAt": "2026-12-18T21:26:47.956Z"
+        "fetchedAt": "2026-12-19T03:01:17.191Z"
       }
     },
     {
@@ -200301,14 +200301,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:26.329Z",
+      "scrapedAt": "2026-12-19T03:00:58.380Z",
       "image": {
         "file": "assets/phones/huawei-mate-90-air.png",
         "width": 1000,
         "height": 1000,
         "bytes": 708274,
         "source": "https://cdn.beebom.com/mobile/huawei-mate-90-air-rose-gold-front-and-back-2.png",
-        "fetchedAt": "2026-12-18T21:26:48.886Z"
+        "fetchedAt": "2026-12-19T03:01:17.457Z"
       }
     },
     {
@@ -205880,14 +205880,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:25.435Z",
+      "scrapedAt": "2026-12-19T03:00:57.561Z",
       "image": {
         "file": "assets/phones/huawei-mate-x8.png",
         "width": 1000,
         "height": 1000,
         "bytes": 919638,
         "source": "https://cdn.beebom.com/mobile/huawei-mate-x8-back3.png",
-        "fetchedAt": "2026-12-18T21:26:52.982Z"
+        "fetchedAt": "2026-12-19T03:01:18.401Z"
       }
     },
     {
@@ -220438,6 +220438,7 @@
         "amount": 13490,
         "text": "₹13,490"
       },
+      "stores": [],
       "score": null,
       "rating": null,
       "marketStatus": null,
@@ -220945,14 +220946,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-11-14T14:42:52.887Z",
+      "scrapedAt": "2026-12-19T03:01:12.468Z",
       "image": {
         "file": "assets/phones/huawei-nova-14i.png",
         "width": 1000,
         "height": 1000,
         "bytes": 795083,
         "source": "https://cdn.beebom.com/mobile/huawei-nova-14i-front-back.png",
-        "fetchedAt": "2026-11-14T16:07:44.692Z"
+        "fetchedAt": "2026-12-19T03:01:18.870Z"
       }
     },
     {
@@ -232127,14 +232128,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:30.554Z",
+      "scrapedAt": "2026-12-19T03:01:02.584Z",
       "image": {
         "file": "assets/phones/huawei-osta-o1-pro.png",
         "width": 1000,
         "height": 1000,
         "bytes": 614177,
         "source": "https://cdn.beebom.com/mobile/huawei-osta-o1-pro-front-back.png",
-        "fetchedAt": "2026-12-18T21:26:53.497Z"
+        "fetchedAt": "2026-12-19T03:01:19.135Z"
       }
     },
     {
@@ -255168,14 +255169,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:56.100Z",
+      "scrapedAt": "2026-12-19T03:00:29.985Z",
       "image": {
         "file": "assets/phones/infinix-gt-50-pro-5g.png",
         "width": 1000,
         "height": 1000,
         "bytes": 1065114,
         "source": "https://cdn.beebom.com/mobile/infinix-gt-50-pro-5g-front-back.png",
-        "fetchedAt": "2026-12-18T21:26:53.775Z"
+        "fetchedAt": "2026-12-19T03:01:19.409Z"
       }
     },
     {
@@ -298443,14 +298444,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:59.804Z",
+      "scrapedAt": "2026-12-19T03:00:33.290Z",
       "image": {
         "file": "assets/phones/infinix-smart-20-hd.png",
         "width": 1000,
         "height": 1000,
         "bytes": 805313,
         "source": "https://cdn.beebom.com/mobile/infinix-smart-20-hd-front-back.png",
-        "fetchedAt": "2026-12-18T21:26:55.676Z"
+        "fetchedAt": "2026-12-19T03:01:19.677Z"
       }
     },
     {
@@ -315772,14 +315773,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:18.386Z",
+      "scrapedAt": "2026-12-19T03:00:50.816Z",
       "image": {
         "file": "assets/phones/iqoo-15r.png",
         "width": 1000,
         "height": 1000,
         "bytes": 870642,
         "source": "https://cdn.beebom.com/mobile/iqoo-15r-front-back-1.png",
-        "fetchedAt": "2026-12-18T21:26:56.188Z"
+        "fetchedAt": "2026-12-19T03:01:19.944Z"
       }
     },
     {
@@ -317051,14 +317052,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:38.066Z",
+      "scrapedAt": "2026-12-19T03:00:13.464Z",
       "image": {
         "file": "assets/phones/iqoo-16.png",
         "width": 1000,
         "height": 1000,
         "bytes": 887038,
         "source": "https://cdn.beebom.com/mobile/iqoo-16-back-front.png",
-        "fetchedAt": "2026-12-18T21:26:57.131Z"
+        "fetchedAt": "2026-12-19T03:01:20.211Z"
       }
     },
     {
@@ -317645,14 +317646,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:37.233Z",
+      "scrapedAt": "2026-12-19T03:00:12.633Z",
       "image": {
         "file": "assets/phones/iqoo-16s.png",
         "width": 1000,
         "height": 1000,
         "bytes": 504762,
         "source": "https://cdn.beebom.com/mobile/iqoo-16s-back-front.png",
-        "fetchedAt": "2026-12-18T21:26:58.806Z"
+        "fetchedAt": "2026-12-19T03:01:20.487Z"
       }
     },
     {
@@ -342941,14 +342942,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:38.404Z",
+      "scrapedAt": "2026-12-19T03:01:10.092Z",
       "image": {
         "file": "assets/phones/iqoo-z10r.png",
         "width": 1000,
         "height": 1000,
         "bytes": 634556,
         "source": "https://cdn.beebom.com/mobile/iqoo-z10r-front-and-back4.png",
-        "fetchedAt": "2026-12-18T21:26:59.705Z"
+        "fetchedAt": "2026-12-19T03:01:20.756Z"
       }
     },
     {
@@ -347792,14 +347793,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:07.831Z",
+      "scrapedAt": "2026-12-19T03:00:40.711Z",
       "image": {
         "file": "assets/phones/iqoo-z11xa-5g.png",
         "width": 1000,
         "height": 1000,
         "bytes": 553545,
         "source": "https://cdn.beebom.com/mobile/iqoo-z11xa-5g-titan-black-front-and-back.png",
-        "fetchedAt": "2026-12-18T21:27:01.010Z"
+        "fetchedAt": "2026-12-19T03:01:21.021Z"
       }
     },
     {
@@ -409641,14 +409642,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:02.491Z",
+      "scrapedAt": "2026-12-19T03:00:35.768Z",
       "image": {
         "file": "assets/phones/lava-bold-n2-lite.png",
         "width": 1000,
         "height": 1000,
         "bytes": 576826,
         "source": "https://cdn.beebom.com/mobile/lava-bold-n2-lite-front-back.png",
-        "fetchedAt": "2026-12-18T21:27:03.750Z"
+        "fetchedAt": "2026-12-19T03:01:21.871Z"
       }
     },
     {
@@ -410582,14 +410583,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:51.494Z",
+      "scrapedAt": "2026-12-19T03:00:25.162Z",
       "image": {
         "file": "assets/phones/lava-bold-n4-5g.png",
         "width": 1000,
         "height": 1000,
         "bytes": 287896,
         "source": "https://cdn.beebom.com/mobile/lava-bold-n4-5g-front-back.png",
-        "fetchedAt": "2026-12-18T21:27:05.260Z"
+        "fetchedAt": "2026-12-19T03:01:22.133Z"
       }
     },
     {
@@ -411105,14 +411106,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:01.627Z",
+      "scrapedAt": "2026-12-19T03:00:34.913Z",
       "image": {
         "file": "assets/phones/lava-bold-n4-lite.png",
         "width": 1000,
         "height": 1000,
         "bytes": 400138,
         "source": "https://cdn.beebom.com/mobile/lava-bold-n4-lite-front-and-back3.png",
-        "fetchedAt": "2026-12-18T21:27:06.195Z"
+        "fetchedAt": "2026-12-19T03:01:22.983Z"
       }
     },
     {
@@ -412117,14 +412118,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:50.611Z",
+      "scrapedAt": "2026-12-19T03:00:11.003Z",
       "image": {
         "file": "assets/phones/lava-bold-n4-pro-4g.png",
         "width": 1000,
         "height": 1000,
         "bytes": 671831,
         "source": "https://cdn.beebom.com/mobile/lava-bold-n4-pro-4g-front-back-1.png",
-        "fetchedAt": "2026-12-18T21:27:06.491Z"
+        "fetchedAt": "2026-12-19T03:01:23.251Z"
       }
     },
     {
@@ -417005,14 +417006,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:41.586Z",
+      "scrapedAt": "2026-12-19T03:00:16.763Z",
       "image": {
         "file": "assets/phones/lava-shark-3-5g.png",
         "width": 1000,
         "height": 1000,
         "bytes": 103457,
         "source": "https://cdn.beebom.com/mobile/lava-shark-3-5g-back-1.png",
-        "fetchedAt": "2026-12-18T21:27:07.501Z"
+        "fetchedAt": "2026-12-19T03:01:23.635Z"
       }
     },
     {
@@ -481093,14 +481094,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:35.874Z",
+      "scrapedAt": "2026-12-19T03:01:07.691Z",
       "image": {
         "file": "assets/phones/moto-g86-power-5g.png",
         "width": 1000,
         "height": 1000,
         "bytes": 703891,
         "source": "https://cdn.beebom.com/mobile/moto-g86-power-5g-front-back-2.png",
-        "fetchedAt": "2026-12-18T21:27:07.778Z"
+        "fetchedAt": "2026-12-19T03:01:23.901Z"
       }
     },
     {
@@ -501220,14 +501221,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:33.707Z",
+      "scrapedAt": "2026-12-19T03:00:09.326Z",
       "image": {
         "file": "assets/phones/motorola-edge-70-fusion.png",
         "width": 1000,
         "height": 1000,
         "bytes": 908318,
         "source": "https://cdn.beebom.com/mobile/motorola-edge-70-fusion-front-and-back1.png",
-        "fetchedAt": "2026-12-18T21:27:08.046Z"
+        "fetchedAt": "2026-12-19T03:01:24.167Z"
       }
     },
     {
@@ -502529,14 +502530,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:17.513Z",
+      "scrapedAt": "2026-12-19T03:00:49.976Z",
       "image": {
         "file": "assets/phones/motorola-edge-70-max.png",
         "width": 1000,
         "height": 1000,
         "bytes": 645489,
         "source": "https://cdn.beebom.com/mobile/motorola-edge-70-max-front-back.png",
-        "fetchedAt": "2026-12-18T21:27:08.311Z"
+        "fetchedAt": "2026-12-19T03:01:24.430Z"
       }
     },
     {
@@ -502559,7 +502560,7 @@
           "url": "https://www.flipkart.com/motorola-edge-70-neo-pantone-sage-128-gb/p/itme5581f89d0311?pid=MOBHTY4SKBQVSZGW&marketplace=FLIPKART&lid=LSTMOBHTY4SKBQVSZGWSKGDKL&pageUID=1796105929360"
         }
       ],
-      "score": 78,
+      "score": 83,
       "rating": null,
       "marketStatus": "Upcoming",
       "highlights": {
@@ -503156,14 +503157,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:54.305Z",
+      "scrapedAt": "2026-12-19T03:00:28.379Z",
       "image": {
         "file": "assets/phones/motorola-edge-70-neo.png",
         "width": 1000,
         "height": 1000,
         "bytes": 642290,
         "source": "https://cdn.beebom.com/mobile/motorola-edge-70-neo-front-back.png",
-        "fetchedAt": "2026-12-18T21:27:09.187Z"
+        "fetchedAt": "2026-12-19T03:01:24.698Z"
       }
     },
     {
@@ -505182,14 +505183,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:15.789Z",
+      "scrapedAt": "2026-12-19T03:00:48.282Z",
       "image": {
         "file": "assets/phones/motorola-edge-70-pro-plus.png",
         "width": 1000,
         "height": 1000,
         "bytes": 847002,
         "source": "https://cdn.beebom.com/mobile/motorola-edge-70-pro-plus-back-front.png",
-        "fetchedAt": "2026-12-18T21:27:09.452Z"
+        "fetchedAt": "2026-12-19T03:01:24.980Z"
       }
     },
     {
@@ -523390,14 +523391,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:47.065Z",
+      "scrapedAt": "2026-12-19T03:00:21.795Z",
       "image": {
         "file": "assets/phones/motorola-razr-70.png",
         "width": 1000,
         "height": 1000,
         "bytes": 1028285,
         "source": "https://cdn.beebom.com/mobile/motorola-razr-70-front-back.png",
-        "fetchedAt": "2026-12-18T21:27:12.612Z"
+        "fetchedAt": "2026-12-19T03:01:25.245Z"
       }
     },
     {
@@ -524069,14 +524070,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:43.409Z",
+      "scrapedAt": "2026-12-19T03:00:18.433Z",
       "image": {
         "file": "assets/phones/motorola-razr-70-plus.png",
         "width": 1000,
         "height": 1000,
         "bytes": 804653,
         "source": "https://cdn.beebom.com/mobile/motorola-razr-70-plus-front-back.png",
-        "fetchedAt": "2026-12-18T21:27:14.269Z"
+        "fetchedAt": "2026-12-19T03:01:27.076Z"
       }
     },
     {
@@ -524743,14 +524744,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:46.093Z",
+      "scrapedAt": "2026-12-19T03:00:20.983Z",
       "image": {
         "file": "assets/phones/motorola-razr-70-ultra.png",
         "width": 1000,
         "height": 1000,
         "bytes": 970115,
         "source": "https://cdn.beebom.com/mobile/motorola-razr-70-ultra-front-back.png",
-        "fetchedAt": "2026-12-18T21:27:15.203Z"
+        "fetchedAt": "2026-12-19T03:01:27.354Z"
       }
     },
     {
@@ -528790,14 +528791,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:32.070Z",
+      "scrapedAt": "2026-12-19T03:00:07.649Z",
       "image": {
         "file": "assets/phones/motorola-signature-27.png",
         "width": 1000,
         "height": 1000,
         "bytes": 698723,
         "source": "https://cdn.beebom.com/mobile/motorola-signature-27-front-and-back1.png",
-        "fetchedAt": "2026-12-18T21:27:15.479Z"
+        "fetchedAt": "2026-12-19T03:01:27.620Z"
       }
     },
     {
@@ -561204,14 +561205,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:39.317Z",
+      "scrapedAt": "2026-12-19T03:01:10.932Z",
       "image": {
         "file": "assets/phones/nothing-phone-3a-pro.png",
         "width": 1000,
         "height": 1000,
         "bytes": 659346,
         "source": "https://cdn.beebom.com/mobile/nothing-phone-3a-pro-front-back.png",
-        "fetchedAt": "2026-12-18T21:27:15.756Z"
+        "fetchedAt": "2026-12-19T03:01:27.883Z"
       }
     },
     {
@@ -573881,14 +573882,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:19.240Z",
+      "scrapedAt": "2026-12-19T03:00:51.623Z",
       "image": {
         "file": "assets/phones/oneplus-15r.png",
         "width": 1000,
         "height": 1000,
         "bytes": 549589,
         "source": "https://cdn.beebom.com/mobile/oneplus-15r-back-front.png",
-        "fetchedAt": "2026-12-18T21:27:16.558Z"
+        "fetchedAt": "2026-12-19T03:01:28.148Z"
       }
     },
     {
@@ -595792,14 +595793,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:13.257Z",
+      "scrapedAt": "2026-12-19T03:00:45.808Z",
       "image": {
         "file": "assets/phones/oneplus-nord-6.png",
         "width": 1000,
         "height": 1000,
         "bytes": 663837,
         "source": "https://cdn.beebom.com/mobile/oneplus-nord-6-front-back.png",
-        "fetchedAt": "2026-12-18T21:27:18.385Z"
+        "fetchedAt": "2026-12-19T03:01:28.415Z"
       }
     },
     {
@@ -601346,14 +601347,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:11.466Z",
+      "scrapedAt": "2026-12-19T03:00:44.074Z",
       "image": {
         "file": "assets/phones/oneplus-nord-ce-6.png",
         "width": 1000,
         "height": 1000,
         "bytes": 636272,
         "source": "https://cdn.beebom.com/mobile/oneplus-nord-ce-6-front-back.png",
-        "fetchedAt": "2026-12-18T21:27:19.276Z"
+        "fetchedAt": "2026-12-19T03:01:28.691Z"
       }
     },
     {
@@ -609722,14 +609723,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:23.624Z",
+      "scrapedAt": "2026-12-19T03:00:55.831Z",
       "image": {
         "file": "assets/phones/oneplus-turbo-6xs.png",
         "width": 1000,
         "height": 1000,
         "bytes": 960881,
         "source": "https://cdn.beebom.com/mobile/oneplus-turbo-6xs-front-back.png",
-        "fetchedAt": "2026-12-18T21:27:19.763Z"
+        "fetchedAt": "2026-12-19T03:01:28.959Z"
       }
     },
     {
@@ -610321,14 +610322,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:21.013Z",
+      "scrapedAt": "2026-12-19T03:00:53.320Z",
       "image": {
         "file": "assets/phones/oneplus-turbo-7.png",
         "width": 1000,
         "height": 1000,
         "bytes": 800697,
         "source": "https://cdn.beebom.com/mobile/oneplus-turbo-7-back-front.png",
-        "fetchedAt": "2026-12-18T21:27:21.804Z"
+        "fetchedAt": "2026-12-19T03:01:29.224Z"
       }
     },
     {
@@ -610938,14 +610939,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:20.152Z",
+      "scrapedAt": "2026-12-19T03:00:52.468Z",
       "image": {
         "file": "assets/phones/oneplus-turbo-7-pro.png",
         "width": 1000,
         "height": 1000,
         "bytes": 1025827,
         "source": "https://cdn.beebom.com/mobile/oneplus-turbo-7-pro-front-back.png",
-        "fetchedAt": "2026-12-18T21:27:23.817Z"
+        "fetchedAt": "2026-12-19T03:01:29.497Z"
       }
     },
     {
@@ -664090,8 +664091,8 @@
       "brand": "Oppo",
       "price": {
         "currency": "₹",
-        "amount": 27999,
-        "text": "₹27,999"
+        "amount": 27935,
+        "text": "₹27,935"
       },
       "stores": [
         {
@@ -664105,8 +664106,8 @@
         {
           "store": "Flipkart",
           "key": "flipkart",
-          "price": 27999,
-          "priceText": "₹27,999",
+          "price": 27935,
+          "priceText": "₹27,935",
           "inStock": true,
           "url": "https://www.flipkart.com/oppo-f33-5g-forest-green-128-gb/p/itm8c5d4a65602fd?pid=MOBHM48F4MDSZTQH&lid=LSTMOBHM48F4MDSZTQHVIW5JO&marketplace=FLIPKART&q=oppo+f33+5g&store=tyy%2F4io&srno=s_1_2&otracker=AS_QueryStore_OrganicAutoSuggest_1_8_na_na_na&otracker1=AS_QueryStore_OrganicAutoSuggest_1_8_na_na_na&fm=organic&iid=7bbde706-c911-4fb3-bbee-7c5bf508c5e3.MOBHM48F4MDSZTQH.SEARCH&ppt=None&ppn=None&ssid=4a3xyyoxg00000001776922278688&qH=58015a706c37aaca&ov_redirect=true"
         }
@@ -664699,14 +664700,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-08T17:26:13.404Z",
+      "scrapedAt": "2026-12-19T03:00:41.557Z",
       "image": {
         "file": "assets/phones/oppo-f33.png",
         "width": 1000,
         "height": 1000,
         "bytes": 342368,
         "source": "https://cdn.beebom.com/mobile/oppo-f33-front-back-1.png",
-        "fetchedAt": "2026-12-08T17:27:10.175Z"
+        "fetchedAt": "2026-12-19T03:01:29.963Z"
       }
     },
     {
@@ -671374,14 +671375,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:57.062Z",
+      "scrapedAt": "2026-12-19T03:00:30.820Z",
       "image": {
         "file": "assets/phones/oppo-find-x10.png",
         "width": 1000,
         "height": 1000,
         "bytes": 850461,
         "source": "https://cdn.beebom.com/mobile/oppo-find-x10-front-and-back-1.png",
-        "fetchedAt": "2026-12-18T21:27:25.728Z"
+        "fetchedAt": "2026-12-19T03:01:30.230Z"
       }
     },
     {
@@ -672441,14 +672442,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:57.979Z",
+      "scrapedAt": "2026-12-19T03:00:31.612Z",
       "image": {
         "file": "assets/phones/oppo-find-x10-pro-max.png",
         "width": 1000,
         "height": 1000,
         "bytes": 639418,
         "source": "https://cdn.beebom.com/mobile/oppo-find-x10-pro-max-front-and-back3.png",
-        "fetchedAt": "2026-12-18T21:27:26.005Z"
+        "fetchedAt": "2026-12-19T03:01:30.494Z"
       }
     },
     {
@@ -696919,14 +696920,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:10.528Z",
+      "scrapedAt": "2026-12-19T03:00:43.242Z",
       "image": {
         "file": "assets/phones/oppo-k14-plus.png",
         "width": 1000,
         "height": 1000,
         "bytes": 597553,
         "source": "https://cdn.beebom.com/mobile/oppo-k14-plus-front-back.png",
-        "fetchedAt": "2026-12-18T21:27:26.296Z"
+        "fetchedAt": "2026-12-19T03:01:30.764Z"
       }
     },
     {
@@ -703994,14 +703995,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:42.471Z",
+      "scrapedAt": "2026-12-19T03:00:17.612Z",
       "image": {
         "file": "assets/phones/oppo-reno-17.png",
         "width": 1000,
         "height": 1000,
         "bytes": 755681,
         "source": "https://cdn.beebom.com/mobile/oppo-reno-17-front-back.png",
-        "fetchedAt": "2026-12-18T21:27:27.174Z"
+        "fetchedAt": "2026-12-19T03:01:31.033Z"
       }
     },
     {
@@ -704637,14 +704638,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:31.446Z",
+      "scrapedAt": "2026-12-19T03:01:03.443Z",
       "image": {
         "file": "assets/phones/oppo-reno-17-pro.png",
         "width": 1000,
         "height": 1000,
         "bytes": 670508,
         "source": "https://cdn.beebom.com/mobile/oppo-reno-17-pro-front-back-1.png",
-        "fetchedAt": "2026-12-18T21:27:29.740Z"
+        "fetchedAt": "2026-12-19T03:01:31.699Z"
       }
     },
     {
@@ -704859,14 +704860,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:38.964Z",
+      "scrapedAt": "2026-12-19T03:00:14.298Z",
       "image": {
         "file": "assets/phones/oppo-reno-17f.png",
         "width": 1000,
         "height": 1000,
         "bytes": 152882,
         "source": "https://cdn.beebom.com/mobile/oppo-reno-17f-back.png",
-        "fetchedAt": "2026-12-18T21:27:30.360Z"
+        "fetchedAt": "2026-12-19T03:01:32.081Z"
       }
     },
     {
@@ -722168,14 +722169,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:44.257Z",
+      "scrapedAt": "2026-12-19T03:00:19.262Z",
       "image": {
         "file": "assets/phones/oppo-reno16-pro.png",
         "width": 1000,
         "height": 1000,
         "bytes": 714491,
         "source": "https://cdn.beebom.com/mobile/oppo-reno16-pro-front-back-1.png",
-        "fetchedAt": "2026-12-18T21:27:31.254Z"
+        "fetchedAt": "2026-12-19T03:01:32.357Z"
       }
     },
     {
@@ -749965,14 +749966,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:36.738Z",
+      "scrapedAt": "2026-12-19T03:01:08.536Z",
       "image": {
         "file": "assets/phones/poco-f7.png",
         "width": 1000,
         "height": 1000,
         "bytes": 802851,
         "source": "https://cdn.beebom.com/mobile/poco-f7-front-back-1.png",
-        "fetchedAt": "2026-12-18T21:27:31.552Z"
+        "fetchedAt": "2026-12-19T03:01:32.629Z"
       }
     },
     {
@@ -766994,14 +766995,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:05.133Z",
+      "scrapedAt": "2026-12-19T03:00:38.217Z",
       "image": {
         "file": "assets/phones/poco-m8x-5g.png",
         "width": 1000,
         "height": 1000,
         "bytes": 744731,
         "source": "https://cdn.beebom.com/mobile/poco-m8x-5g-front-back.png",
-        "fetchedAt": "2026-12-18T21:27:32.479Z"
+        "fetchedAt": "2026-12-19T03:01:32.898Z"
       }
     },
     {
@@ -775508,14 +775509,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:40.209Z",
+      "scrapedAt": "2026-12-19T03:01:11.753Z",
       "image": {
         "file": "assets/phones/poco-x7-pro-5g.png",
         "width": 1000,
         "height": 1000,
         "bytes": 1115498,
         "source": "https://cdn.beebom.com/mobile/poco-x7-pro-5g/poco-x7-pro-5g-front-and-back-1.png",
-        "fetchedAt": "2026-12-18T21:27:32.782Z"
+        "fetchedAt": "2026-12-19T03:01:33.165Z"
       }
     },
     {
@@ -776182,14 +776183,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:06.909Z",
+      "scrapedAt": "2026-12-19T03:00:39.860Z",
       "image": {
         "file": "assets/phones/poco-x8.png",
         "width": 1000,
         "height": 1000,
         "bytes": 757357,
         "source": "https://cdn.beebom.com/mobile/poco-x8-back-front.png",
-        "fetchedAt": "2026-12-18T21:27:33.060Z"
+        "fetchedAt": "2026-12-19T03:01:33.430Z"
       }
     },
     {
@@ -776890,14 +776891,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:09.644Z",
+      "scrapedAt": "2026-12-19T03:00:42.409Z",
       "image": {
         "file": "assets/phones/poco-x8-power-5g.png",
         "width": 1000,
         "height": 1000,
         "bytes": 1040719,
         "source": "https://cdn.beebom.com/mobile/poco-x8-power-5g-back-front.png",
-        "fetchedAt": "2026-12-18T21:27:33.344Z"
+        "fetchedAt": "2026-12-19T03:01:33.698Z"
       }
     },
     {
@@ -778265,14 +778266,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:14.922Z",
+      "scrapedAt": "2026-12-19T03:00:47.442Z",
       "image": {
         "file": "assets/phones/poco-x8-pro-max.png",
         "width": 1000,
         "height": 1000,
         "bytes": 518593,
         "source": "https://cdn.beebom.com/mobile/poco-x8-pro-max-back-front.png",
-        "fetchedAt": "2026-12-18T21:27:33.637Z"
+        "fetchedAt": "2026-12-19T03:01:33.963Z"
       }
     },
     {
@@ -800429,14 +800430,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:40.762Z",
+      "scrapedAt": "2026-12-19T03:00:15.966Z",
       "image": {
         "file": "assets/phones/realme-17-ultra.png",
         "width": 1000,
         "height": 1000,
         "bytes": 989507,
         "source": "https://cdn.beebom.com/mobile/realme-17-ultra-front-back-1.png",
-        "fetchedAt": "2026-12-18T21:27:33.907Z"
+        "fetchedAt": "2026-12-19T03:01:34.243Z"
       }
     },
     {
@@ -832321,14 +832322,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:45.191Z",
+      "scrapedAt": "2026-12-19T03:00:20.114Z",
       "image": {
         "file": "assets/phones/realme-c81.png",
         "width": 1000,
         "height": 1000,
         "bytes": 947279,
         "source": "https://cdn.beebom.com/mobile/realme-c81-front-back.png",
-        "fetchedAt": "2026-12-18T21:27:35.852Z"
+        "fetchedAt": "2026-12-19T03:01:34.510Z"
       }
     },
     {
@@ -839121,14 +839122,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:48.843Z",
+      "scrapedAt": "2026-12-19T03:00:23.464Z",
       "image": {
         "file": "assets/phones/realme-gt-8.png",
         "width": 1000,
         "height": 1000,
         "bytes": 410197,
         "source": "https://cdn.beebom.com/mobile/realme-gt-8-front-back.png",
-        "fetchedAt": "2026-12-18T21:27:36.168Z"
+        "fetchedAt": "2026-12-19T03:01:36.157Z"
       }
     },
     {
@@ -851457,14 +851458,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:04.234Z",
+      "scrapedAt": "2026-12-19T03:00:37.295Z",
       "image": {
         "file": "assets/phones/realme-narzo-100x-5g.png",
         "width": 1000,
         "height": 1000,
         "bytes": 1304435,
         "source": "https://cdn.beebom.com/mobile/realme-narzo-100x-5g-front-back.png",
-        "fetchedAt": "2026-12-18T21:27:37.129Z"
+        "fetchedAt": "2026-12-19T03:01:38.098Z"
       }
     },
     {
@@ -869113,14 +869114,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:12.410Z",
+      "scrapedAt": "2026-12-19T03:00:44.943Z",
       "image": {
         "file": "assets/phones/realme-narzo-power.png",
         "width": 1000,
         "height": 1000,
         "bytes": 788460,
         "source": "https://cdn.beebom.com/mobile/realme-narzo-power-front-and-back-1.png",
-        "fetchedAt": "2026-12-18T21:27:37.435Z"
+        "fetchedAt": "2026-12-19T03:01:38.369Z"
       }
     },
     {
@@ -881339,14 +881340,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:34.586Z",
+      "scrapedAt": "2026-12-19T03:00:10.182Z",
       "image": {
         "file": "assets/phones/realme-p4-power.png",
         "width": 1000,
         "height": 1000,
         "bytes": 694929,
         "source": "https://cdn.beebom.com/mobile/realme-p4-power-front-back.png",
-        "fetchedAt": "2026-12-18T21:27:38.398Z"
+        "fetchedAt": "2026-12-19T03:01:38.643Z"
       }
     },
     {
@@ -980054,14 +980055,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:14.080Z",
+      "scrapedAt": "2026-12-19T03:00:46.648Z",
       "image": {
         "file": "assets/phones/redmi-note-17-pro-max.png",
         "width": 1000,
         "height": 1000,
         "bytes": 405979,
         "source": "https://cdn.beebom.com/mobile/redmi-note-17-pro-max-back-front.png",
-        "fetchedAt": "2026-12-18T21:27:39.329Z"
+        "fetchedAt": "2026-12-19T03:01:38.909Z"
       }
     },
     {
@@ -988926,14 +988927,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:29.734Z",
+      "scrapedAt": "2026-12-19T03:01:01.728Z",
       "image": {
         "file": "assets/phones/redmi-r80-5g.png",
         "width": 1000,
         "height": 1000,
         "bytes": 1033106,
         "source": "https://cdn.beebom.com/mobile/redmi-r80-5g-black-front-and-back.png",
-        "fetchedAt": "2026-12-18T21:27:40.220Z"
+        "fetchedAt": "2026-12-19T03:01:39.171Z"
       }
     },
     {
@@ -1002412,14 +1002413,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:55.204Z",
+      "scrapedAt": "2026-12-19T03:00:29.151Z",
       "image": {
         "file": "assets/phones/samsung-galaxy-a08.png",
         "width": 1000,
         "height": 1000,
         "bytes": 366500,
         "source": "https://cdn.beebom.com/mobile/samsung-galaxy-a08-front-back.png",
-        "fetchedAt": "2026-12-18T21:27:40.499Z"
+        "fetchedAt": "2026-12-19T03:01:39.444Z"
       }
     },
     {
@@ -1051647,14 +1051648,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:58.883Z",
+      "scrapedAt": "2026-12-19T03:00:32.458Z",
       "image": {
         "file": "assets/phones/samsung-galaxy-f70.png",
         "width": 1000,
         "height": 1000,
         "bytes": 808843,
         "source": "https://cdn.beebom.com/mobile/samsung-galaxy-f70-front-back-2.png",
-        "fetchedAt": "2026-12-18T21:27:41.384Z"
+        "fetchedAt": "2026-12-19T03:01:39.714Z"
       }
     },
     {
@@ -1152117,9 +1152118,10 @@
         "amount": 5199,
         "text": "₹5,199"
       },
-      "score": 17,
+      "stores": [],
+      "score": 21,
       "rating": 3.5,
-      "marketStatus": null,
+      "marketStatus": "Upcoming",
       "highlights": {
         "Processor": "Snapdragon 215",
         "Display": "5.5 inches",
@@ -1152517,14 +1152519,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-11-14T14:42:54.500Z",
+      "scrapedAt": "2026-12-19T03:01:13.289Z",
       "image": {
         "file": "assets/phones/tcl-l7.png",
         "width": 1000,
         "height": 1000,
         "bytes": 562539,
         "source": "https://cdn.beebom.com/mobile/tcl-l7-front-back-side.png",
-        "fetchedAt": "2026-11-14T16:14:18.484Z"
+        "fetchedAt": "2026-12-19T03:01:40.408Z"
       }
     },
     {
@@ -1225462,14 +1225464,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:37.572Z",
+      "scrapedAt": "2026-12-19T03:01:09.258Z",
       "image": {
         "file": "assets/phones/vivo-s2-fe.png",
         "width": 1000,
         "height": 1000,
         "bytes": 630222,
         "source": "https://cdn.beebom.com/mobile/vivo-s2-fe-back-front.png",
-        "fetchedAt": "2026-12-18T21:27:43.712Z"
+        "fetchedAt": "2026-12-19T03:01:40.673Z"
       }
     },
     {
@@ -1233002,14 +1233004,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:22.731Z",
+      "scrapedAt": "2026-12-19T03:00:55.034Z",
       "image": {
         "file": "assets/phones/vivo-s70.png",
         "width": 1000,
         "height": 1000,
         "bytes": 549175,
         "source": "https://cdn.beebom.com/mobile/vivo-s70-front-back.png",
-        "fetchedAt": "2026-12-18T21:27:45.425Z"
+        "fetchedAt": "2026-12-19T03:01:40.940Z"
       }
     },
     {
@@ -1233617,14 +1233619,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:21.899Z",
+      "scrapedAt": "2026-12-19T03:00:54.164Z",
       "image": {
         "file": "assets/phones/vivo-s70-fe.png",
         "width": 1000,
         "height": 1000,
         "bytes": 549175,
         "source": "https://cdn.beebom.com/mobile/vivo-s70-fe-front-back.png",
-        "fetchedAt": "2026-12-18T21:27:47.151Z"
+        "fetchedAt": "2026-12-19T03:01:41.209Z"
       }
     },
     {
@@ -1244523,14 +1244525,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:33.198Z",
+      "scrapedAt": "2026-12-19T03:01:05.164Z",
       "image": {
         "file": "assets/phones/vivo-t4x-5g.png",
         "width": 1000,
         "height": 1000,
         "bytes": 604227,
         "source": "https://cdn.beebom.com/mobile/vivo-t4x-front-and-back-6.png",
-        "fetchedAt": "2026-12-18T21:27:48.045Z"
+        "fetchedAt": "2026-12-19T03:01:41.475Z"
       }
     },
     {
@@ -1245727,14 +1245729,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:35.032Z",
+      "scrapedAt": "2026-12-19T03:01:06.843Z",
       "image": {
         "file": "assets/phones/vivo-t5-5g.png",
         "width": 1000,
         "height": 1000,
         "bytes": 555831,
         "source": "https://cdn.beebom.com/mobile/vivo-t5-5g-front-back-1.png",
-        "fetchedAt": "2026-12-18T21:27:49.753Z"
+        "fetchedAt": "2026-12-19T03:01:41.742Z"
       }
     },
     {
@@ -1246333,14 +1246335,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:06.051Z",
+      "scrapedAt": "2026-12-19T03:00:39.023Z",
       "image": {
         "file": "assets/phones/vivo-t5-lite-5g.png",
         "width": 1000,
         "height": 1000,
         "bytes": 608811,
         "source": "https://cdn.beebom.com/mobile/vivo-t5-lite-5g-front-back-1.png",
-        "fetchedAt": "2026-12-18T21:27:50.637Z"
+        "fetchedAt": "2026-12-19T03:01:42.007Z"
       }
     },
     {
@@ -1275083,14 +1275085,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:34.115Z",
+      "scrapedAt": "2026-12-19T03:01:06.047Z",
       "image": {
         "file": "assets/phones/vivo-v80.png",
         "width": 1000,
         "height": 1000,
         "bytes": 935108,
         "source": "https://cdn.beebom.com/mobile/vivo-v80-front-back-2.png",
-        "fetchedAt": "2026-12-18T21:27:50.905Z"
+        "fetchedAt": "2026-12-19T03:01:42.278Z"
       }
     },
     {
@@ -1275652,14 +1275654,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:49.754Z",
+      "scrapedAt": "2026-12-19T03:00:24.344Z",
       "image": {
         "file": "assets/phones/vivo-v80-fe.png",
         "width": 1000,
         "height": 1000,
         "bytes": 698534,
         "source": "https://cdn.beebom.com/mobile/vivo-v80-fe-front-back-canyon-red.png",
-        "fetchedAt": "2026-12-18T21:27:51.793Z"
+        "fetchedAt": "2026-12-19T03:01:42.540Z"
       }
     },
     {
@@ -1290169,14 +1290171,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:16.673Z",
+      "scrapedAt": "2026-12-19T03:00:49.143Z",
       "image": {
         "file": "assets/phones/vivo-x200t.png",
         "width": 1000,
         "height": 1000,
         "bytes": 624155,
         "source": "https://cdn.beebom.com/mobile/vivo-x200t-light-purple-front-and-back.png",
-        "fetchedAt": "2026-12-18T21:27:52.287Z"
+        "fetchedAt": "2026-12-19T03:01:42.811Z"
       }
     },
     {
@@ -1298233,14 +1298235,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:35.417Z",
+      "scrapedAt": "2026-12-19T03:00:25.996Z",
       "image": {
         "file": "assets/phones/vivo-x500.png",
         "width": 1000,
         "height": 1000,
         "bytes": 868369,
         "source": "https://cdn.beebom.com/mobile/vivo-x500-titanium-black-front-and-back.png",
-        "fetchedAt": "2026-12-18T21:27:52.775Z"
+        "fetchedAt": "2026-12-19T03:01:43.083Z"
       }
     },
     {
@@ -1298963,14 +1298965,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:52.421Z",
+      "scrapedAt": "2026-12-19T03:00:26.791Z",
       "image": {
         "file": "assets/phones/vivo-x500-pro.png",
         "width": 1000,
         "height": 1000,
         "bytes": 628052,
         "source": "https://cdn.beebom.com/mobile/vivo-x500-pro-eternal-black-front-and-back.png",
-        "fetchedAt": "2026-12-18T21:27:53.712Z"
+        "fetchedAt": "2026-12-19T03:01:43.349Z"
       }
     },
     {
@@ -1299712,14 +1299714,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:53.351Z",
+      "scrapedAt": "2026-12-19T03:00:27.590Z",
       "image": {
         "file": "assets/phones/vivo-x500-pro-max.png",
         "width": 1000,
         "height": 1000,
         "bytes": 835781,
         "source": "https://cdn.beebom.com/mobile/vivo-x500-pro-max-front-and-back2.png",
-        "fetchedAt": "2026-12-18T21:27:54.202Z"
+        "fetchedAt": "2026-12-19T03:01:43.612Z"
       }
     },
     {
@@ -1300320,14 +1300322,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:24.488Z",
+      "scrapedAt": "2026-12-19T03:00:56.700Z",
       "image": {
         "file": "assets/phones/vivo-x500e.png",
         "width": 1000,
         "height": 1000,
         "bytes": 688682,
         "source": "https://cdn.beebom.com/mobile/vivo-x500e-front-back.png",
-        "fetchedAt": "2026-12-18T21:27:56.090Z"
+        "fetchedAt": "2026-12-19T03:01:43.888Z"
       }
     },
     {
@@ -1375609,14 +1375611,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:26:32.359Z",
+      "scrapedAt": "2026-12-19T03:01:04.308Z",
       "image": {
         "file": "assets/phones/vivo-y6k.png",
         "width": 1000,
         "height": 1000,
         "bytes": 754821,
         "source": "https://cdn.beebom.com/mobile/vivo-y6k-front-back.png",
-        "fetchedAt": "2026-12-18T21:27:57.021Z"
+        "fetchedAt": "2026-12-19T03:01:44.151Z"
       }
     },
     {
@@ -1386354,14 +1386356,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:39.862Z",
+      "scrapedAt": "2026-12-19T03:00:15.155Z",
       "image": {
         "file": "assets/phones/wobble-speed-5g.png",
         "width": 1000,
         "height": 1000,
         "bytes": 1096487,
         "source": "https://cdn.beebom.com/mobile/wobble-speed-5g-back.png",
-        "fetchedAt": "2026-12-18T21:27:58.037Z"
+        "fetchedAt": "2026-12-19T03:01:44.543Z"
       }
     },
     {
@@ -1417248,14 +1417250,14 @@
           }
         ]
       },
-      "scrapedAt": "2026-12-18T21:25:36.307Z",
+      "scrapedAt": "2026-12-19T03:00:11.843Z",
       "image": {
         "file": "assets/phones/xiaomi-18-pro.png",
         "width": 1000,
         "height": 1000,
         "bytes": 1017937,
         "source": "https://cdn.beebom.com/mobile/xiaomi-18-pro-transparent-edition-front-and-back.png",
-        "fetchedAt": "2026-12-18T21:27:58.976Z"
+        "fetchedAt": "2026-12-19T03:01:44.811Z"
       }
     },
     {
@@ -1461401,7 +1461403,7 @@
     }
   ],
   "imageStats": {
-    "generatedAt": "2026-12-18T21:27:58.976Z",
+    "generatedAt": "2026-12-19T03:01:44.811Z",
     "count": 2546,
     "minWidth": 497,
     "maxWidth": 2000
